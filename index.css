@@ -1,0 +1,105 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fce4ec; /* Màu nền hồng nhạt */
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    flex-direction: column;
+}
+
+.flower-container {
+    position: relative;
+    width: 200px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flower {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 50px; /* Điều chỉnh vị trí của hoa */
+}
+
+.petal {
+    position: absolute;
+    width: 60px;
+    height: 100px;
+    background-color: #ff80ab; /* Màu cánh hoa */
+    border-radius: 50%;
+    opacity: 0.8;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.petal.p1 { transform: rotate(0deg) translateY(-30px); }
+.petal.p2 { transform: rotate(45deg) translateY(-30px); }
+.petal.p3 { transform: rotate(90deg) translateY(-30px); }
+.petal.p4 { transform: rotate(135deg) translateY(-30px); }
+.petal.p5 { transform: rotate(180deg) translateY(-30px); }
+.petal.p6 { transform: rotate(225deg) translateY(-30px); }
+.petal.p7 { transform: rotate(270deg) translateY(-30px); }
+.petal.p8 { transform: rotate(315deg) translateY(-30px); }
+
+.center {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: #ffeb3b; /* Màu nhụy hoa */
+    border-radius: 50%;
+    z-index: 10;
+    box-shadow: 0 0 15px rgba(255, 235, 59, 0.7);
+}
+
+.stem {
+    position: absolute;
+    width: 8px;
+    height: 150px;
+    background-color: #66bb6a; /* Màu thân cây */
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 4px;
+    z-index: -1;
+    top: 150px; /* Điều chỉnh vị trí thân cây */
+}
+
+.leaf {
+    position: absolute;
+    width: 50px;
+    height: 25px;
+    background-color: #81c784; /* Màu lá */
+    border-radius: 0 50% 50% 50%;
+    z-index: 0;
+}
+
+.leaf1 {
+    top: 190px;
+    left: calc(50% - 40px);
+    transform: rotate(-30deg);
+}
+
+.leaf2 {
+    top: 220px;
+    right: calc(50% - 40px);
+    transform: rotate(30deg);
+    border-radius: 50% 0 50% 50%; /* Điều chỉnh để lá quay ngược lại */
+}
+
+.message {
+    margin-top: 30px;
+    font-size: 1.5em;
+    color: #d81b60; /* Màu chữ thông điệp */
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+
+
